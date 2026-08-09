@@ -1,0 +1,69 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+    font-family: '-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.display-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+#webcam {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    transform: scaleX(-1);
+}
+
+#output-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    pointer-events: none;
+}
+
+#webgl-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+}
+
+#hud-overlay {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #ff007f;
+    background: rgba(10, 10, 14, 0.85);
+    border: 1px solid rgba(255, 0, 127, 0.3);
+    padding: 12px 26px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    z-index: 12;
+    pointer-events: none;
+    box-shadow: 0 0 20px rgba(255, 0, 127, 0.1);
+    text-transform: uppercase;
+    text-align: center;
+    min-width: 550px;
+    backdrop-filter: blur(5px);
+    transition: all 0.2s ease;
+}

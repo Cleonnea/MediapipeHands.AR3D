@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate AR 3D Spatial Grid Builder</title>
+    
+    <!-- Pustaka Eksternal (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Menghubungkan File CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="display-container">
+        <video id="webcam" autoplay playsinline muted></video>
+        <canvas id="webgl-canvas"></canvas>
+        <canvas id="output-canvas"></canvas>
+
+        <div id="hud-overlay">INITIALIZING SPATIAL 3D ENGINE...</div>
+    </div>
+
+    <!-- Menghubungkan File JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
